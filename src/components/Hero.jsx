@@ -6,8 +6,8 @@ function Hero() {
   ];
   return (
     <section className="overflow-hidden bg-[#0b0b0c] text-white">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-16">
+        <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
           <div className="max-w-3xl">
             <p className="mb-4 text-sm uppercase tracking-[0.22em] text-amber-400">
               Барбершоп премиум-класса
@@ -53,35 +53,35 @@ function Hero() {
               ))}
             </div>
           </div>
-          <div className="relative">
+          <div className="relative lg:self-stretch">
             <div className="absolute -left-6 top-8 hidden h-24 w-24 rounded-full bg-amber-400/10 blur-2xl sm:block" />
             <div className="absolute -right-8 bottom-8 hidden h-28 w-28 rounded-full bg-white/5 blur-2xl sm:block" />
-            <div className="overflow-hidden rounded-3xl border border-zinc-800 bg-[#141416] shadow-2xl shadow-black/30">
-              <div className="aspect-[4/5] w-full bg-gradient-to-br from-zinc-900 via-zinc-800 to-zinc-900">
-                <img
-                  src="https://via.placeholder.com/900x1100?text=Barbershop+Photo"
-                  alt="Интерьер барбершопа"
-                  className="h-full w-full object-cover opacity-90"
-                />
+            <div className="grid gap-4 lg:h-full lg:grid-rows-[1fr_auto]">
+              <div className="overflow-hidden rounded-3xl border border-zinc-800 bg-[#141416] shadow-2xl shadow-black/30">
+                <div className="aspect-[4/4.8] w-full bg-gradient-to-br from-zinc-900 via-zinc-800 to-zinc-900 lg:h-full lg:aspect-auto">
+                  <img
+                    src="https://via.placeholder.com/900x1100?text=Barbershop+Photo"
+                    alt="Интерьер барбершопа"
+                    className="h-full w-full object-cover opacity-90"
+                  />
+                </div>
               </div>
-              <div className="border-t border-zinc-800 px-5 py-5 sm:px-6">
-                <div className="flex items-center justify-between gap-4">
-                  <div>
-                    <p className="text-sm uppercase tracking-[0.18em] text-zinc-500">
-                      Премиальный сервис
-                    </p>
-                    <p className="mt-2 text-base font-medium text-white sm:text-lg">
-                      Стиль, точность и внимание к деталям
-                    </p>
-                  </div>
-                  <div className="shrink-0 rounded-2xl border border-zinc-700 bg-[#1a1a1c] px-4 py-3 text-right">
-                    <p className="text-xs uppercase tracking-[0.18em] text-zinc-500">
-                      Запись
-                    </p>
-                    <p className="mt-1 text-sm font-medium text-amber-400">
-                      Сегодня / Завтра
-                    </p>
-                  </div>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <div className="rounded-2xl border border-zinc-800 bg-[#141416] px-5 py-5">
+                  <p className="text-sm uppercase tracking-[0.18em] text-zinc-500">
+                    Премиальный сервис
+                  </p>
+                  <p className="mt-2 text-base font-medium text-white sm:text-lg">
+                    Стиль, точность и внимание к деталям
+                  </p>
+                </div>
+                <div className="rounded-2xl border border-zinc-800 bg-[#141416] px-5 py-5">
+                  <p className="text-sm uppercase tracking-[0.18em] text-zinc-500">
+                    Запись
+                  </p>
+                  <p className="mt-2 text-base font-medium text-amber-400 sm:text-lg">
+                    Сегодня / Завтра
+                  </p>
                 </div>
               </div>
             </div>
