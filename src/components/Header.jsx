@@ -35,7 +35,7 @@ function Header() {
           </a>
         </nav>
         <a
-          href="https://t.me/your_barbershop"
+          href="#contacts"
           target="_blank"
           rel="noreferrer"
           className="inline-flex items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-medium text-black transition hover:bg-amber-300 sm:px-5"

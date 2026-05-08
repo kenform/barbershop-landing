@@ -5,21 +5,21 @@ function Barbers() {
       initials: "А",
       experience: "Опыт 7 лет",
       specialty: "Классические стрижки, fade, оформление бороды",
-      telegram: "https://t.me/your_barbershop",
+      telegram: "#contacts",
     },
     {
       name: "Дмитрий",
       initials: "Д",
       experience: "Опыт 5 лет",
       specialty: "Современные стрижки, текстура, индивидуальный стиль",
-      telegram: "https://t.me/your_barbershop",
+      telegram: "#contacts",
     },
     {
       name: "Максим",
       initials: "М",
       experience: "Опыт 6 лет",
       specialty: "Борода, опасное бритьё, премиальный уход",
-      telegram: "https://t.me/your_barbershop",
+      telegram: "#contacts",
     },
   ];
   return (

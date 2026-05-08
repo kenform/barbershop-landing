@@ -47,7 +47,7 @@ function Location() {
                 Построить маршрут
               </a>
               <a
-                href="https://t.me/your_barbershop"
+                href="#contacts"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-xl border border-zinc-700 px-6 py-3 text-sm font-medium text-white transition hover:border-zinc-500 hover:bg-zinc-900"
