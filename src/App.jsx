@@ -6,14 +6,14 @@ import Location from "./components/Location";
 import CTA from "./components/CTA";
 function App() {
   return (
-    <>
+    <div className="min-h-screen overflow-hidden bg-[#0b0b0c] text-white">
       <Hero />
       <Services />
       <Barbers />
       <Reviews />
       <Location />
       <CTA />
-    </>
+    </div>
   );
 }
 export default App;
