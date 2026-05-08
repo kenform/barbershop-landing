@@ -1,6 +1,6 @@
 function Location() {
   return (
-    <section className="bg-[#0d0d0d] text-white">
+    <section id="contacts" className="bg-[#0d0d0d] text-white">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="grid gap-8 lg:grid-cols-2 lg:items-stretch">
           <div className="rounded-2xl border border-zinc-800 bg-[#161616] p-6 sm:p-8">
@@ -57,13 +57,30 @@ function Location() {
             </div>
           </div>
           <div className="overflow-hidden rounded-2xl border border-zinc-800 bg-[#161616]">
-            <div className="flex h-[320px] items-center justify-center bg-zinc-900 text-center text-zinc-500 sm:h-[380px] lg:h-full">
-              <div className="px-6">
-                <p className="text-sm uppercase tracking-[0.2em] text-zinc-600">
+            <div className="relative h-[260px] overflow-hidden bg-[#111214] sm:h-[320px] lg:h-full">
+              <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:36px_36px]" />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.12),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.05),transparent_30%)]" />
+              <div className="absolute left-[24%] top-[28%] h-16 w-16 rounded-full bg-white/[0.03] blur-2xl" />
+              <div className="absolute right-[18%] bottom-[22%] h-20 w-20 rounded-full bg-amber-400/10 blur-3xl" />
+              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+                <div className="relative flex flex-col items-center">
+                  <div className="h-4 w-4 rounded-full bg-amber-400 shadow-[0_0_0_6px_rgba(245,158,11,0.12)]" />
+                  <div className="mt-3 rounded-2xl border border-zinc-700 bg-[#171719]/90 px-4 py-3 text-center backdrop-blur-sm">
+                    <p className="text-xs uppercase tracking-[0.18em] text-zinc-500">
+                      Локация
+                    </p>
+                    <p className="mt-1 text-sm font-medium text-white sm:text-base">
+                      Центр города
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/40 to-transparent px-5 py-5">
+                <p className="text-sm uppercase tracking-[0.18em] text-zinc-500">
                   Карта
                 </p>
-                <p className="mt-3 text-base sm:text-lg">
-                  Здесь будет встроенная карта
+                <p className="mt-2 text-base font-medium text-white sm:text-lg">
+                  Удобно добраться и легко найти
                 </p>
               </div>
             </div>
