@@ -4,26 +4,26 @@ function Barbers() {
       name: "Алексей",
       experience: "Опыт 7 лет",
       specialty: "Классические стрижки, fade, оформление бороды",
-      image: "https://via.placeholder.com/600x700?text=Barber+1",
+      initials: "А",
       telegram: "https://t.me/your_barbershop",
     },
     {
       name: "Дмитрий",
       experience: "Опыт 5 лет",
       specialty: "Современные стрижки, текстура, индивидуальный стиль",
-      image: "https://via.placeholder.com/600x700?text=Barber+2",
+      initials: "Д",
       telegram: "https://t.me/your_barbershop",
     },
     {
       name: "Максим",
       experience: "Опыт 6 лет",
       specialty: "Борода, опасное бритьё, премиальный уход",
-      image: "https://via.placeholder.com/600x700?text=Barber+3",
+      initials: "М",
       telegram: "https://t.me/your_barbershop",
     },
   ];
   return (
-    <section className="bg-[#0d0d0d] text-white">
+    <section id="barbers" className="bg-[#0d0d0d] text-white">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="max-w-2xl">
           <p className="mb-3 text-sm uppercase tracking-[0.2em] text-amber-400">
@@ -43,12 +43,15 @@ function Barbers() {
               key={barber.name}
               className="overflow-hidden rounded-2xl border border-zinc-800 bg-[#161616] transition hover:border-amber-400/40 hover:bg-[#1b1b1b]"
             >
-              <div className="aspect-[4/5] w-full overflow-hidden bg-zinc-900">
-                <img
-                  src={barber.image}
-                  alt={barber.name}
-                  className="h-full w-full object-cover"
-                />
+              <div className="relative aspect-[4/5] w-full overflow-hidden bg-gradient-to-br from-[#1d1d1f] via-[#111214] to-[#0a0a0b]">
+                <div className="absolute left-1/2 top-1/2 h-28 w-28 -translate-x-1/2 -translate-y-1/2 rounded-full bg-amber-400/10 blur-2xl" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.08),transparent_35%)]" />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="text-6xl font-semibold tracking-[0.08em] text-white/90 sm:text-7xl">
+                    {barber.initials}
+                  </span>
+                </div>
+                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/40 to-transparent" />
               </div>
               <div className="p-5 sm:p-6">
                 <div className="flex items-start justify-between gap-3">
