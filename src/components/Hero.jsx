@@ -6,14 +6,14 @@ function Hero() {
   ];
   return (
     <section className="relative overflow-hidden bg-[#0b0b0c] text-white">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.12),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.05),transparent_30%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.12),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.04),transparent_28%)]" />
       <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
-        <div className="grid items-center gap-8 lg:grid-cols-[1.02fr_0.98fr] lg:gap-10">
+        <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
           <div className="max-w-3xl">
             <p className="mb-4 text-sm uppercase tracking-[0.22em] text-amber-400">
               Барбершоп премиум-класса
             </p>
-            <h1 className="text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
               Стрижки и бритьё
               <span className="block text-amber-400">с характером</span>
             </h1>
@@ -55,44 +55,47 @@ function Hero() {
             </div>
           </div>
           <div className="relative">
-            <div className="absolute -left-6 top-10 hidden h-24 w-24 rounded-full bg-amber-400/10 blur-3xl sm:block" />
+            <div className="absolute -left-6 top-8 hidden h-24 w-24 rounded-full bg-amber-400/10 blur-3xl sm:block" />
             <div className="absolute -right-6 bottom-8 hidden h-28 w-28 rounded-full bg-white/5 blur-3xl sm:block" />
-            <div className="overflow-hidden rounded-3xl border border-zinc-800 bg-[#141416]/90 shadow-2xl shadow-black/30 backdrop-blur-sm">
-              <div className="grid gap-4 p-4 sm:p-5">
-                <div className="relative overflow-hidden rounded-2xl border border-zinc-800 bg-gradient-to-br from-[#1b1b1d] via-[#111214] to-[#0c0c0d]">
-                  <div className="aspect-[4/4.6] w-full">
-                    <img
-                      src="https://via.placeholder.com/900x1100?text=Barbershop+Atmosphere"
-                      alt="Атмосфера барбершопа"
-                      className="h-full w-full object-cover opacity-85"
-                    />
-                  </div>
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 sm:p-5">
-                    <p className="text-xs uppercase tracking-[0.18em] text-zinc-300">
-                      Премиальный сервис
-                    </p>
-                    <p className="mt-2 text-base font-medium text-white sm:text-lg">
-                      Атмосфера, в которую хочется возвращаться
-                    </p>
+            <div className="relative overflow-hidden rounded-3xl border border-zinc-800 bg-[#141416]/90 p-4 shadow-2xl shadow-black/30 backdrop-blur-sm sm:p-5">
+              <div className="relative overflow-hidden rounded-2xl border border-zinc-800 bg-gradient-to-br from-[#1b1b1d] via-[#111214] to-[#09090a]">
+                <div className="aspect-[4/4.8] w-full">
+                  <div className="relative h-full w-full overflow-hidden">
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.10),transparent_35%)]" />
+                    <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,255,255,0.05),transparent_35%)]" />
+                    <div className="absolute -left-8 top-10 h-40 w-40 rounded-full bg-amber-400/10 blur-3xl" />
+                    <div className="absolute right-0 top-0 h-52 w-52 rounded-full bg-white/[0.04] blur-3xl" />
+                    <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-black/45 to-transparent" />
+                    <div className="absolute left-5 top-5 rounded-full border border-zinc-700 bg-[#171719]/90 px-3 py-1.5 text-xs uppercase tracking-[0.18em] text-zinc-300 backdrop-blur-sm sm:left-6 sm:top-6">
+                      Premium grooming
+                    </div>
+                    <div className="absolute bottom-6 left-6 right-6">
+                      <p className="text-sm uppercase tracking-[0.18em] text-zinc-400">
+                        Атмосфера
+                      </p>
+                      <p className="mt-2 max-w-xs text-lg font-medium text-white sm:text-xl">
+                        Стиль, точность и внимание к деталям
+                      </p>
+                    </div>
                   </div>
                 </div>
-                <div className="grid gap-3 sm:grid-cols-2">
-                  <div className="rounded-2xl border border-zinc-800 bg-[#171719] px-4 py-4">
-                    <p className="text-xs uppercase tracking-[0.18em] text-zinc-500">
-                      Запись
-                    </p>
-                    <p className="mt-2 text-sm font-medium text-amber-400 sm:text-base">
-                      Сегодня / Завтра
-                    </p>
-                  </div>
-                  <div className="rounded-2xl border border-zinc-800 bg-[#171719] px-4 py-4">
-                    <p className="text-xs uppercase tracking-[0.18em] text-zinc-500">
-                      Формат
-                    </p>
-                    <p className="mt-2 text-sm font-medium text-white sm:text-base">
-                      Стрижки, борода, бритьё
-                    </p>
-                  </div>
+              </div>
+              <div className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-zinc-800 bg-[#171719] px-4 py-4 sm:px-5">
+                <div>
+                  <p className="text-xs uppercase tracking-[0.18em] text-zinc-500">
+                    Рейтинг
+                  </p>
+                  <p className="mt-2 text-base font-medium text-white sm:text-lg">
+                    Клиенты возвращаются снова
+                  </p>
+                </div>
+                <div className="shrink-0 rounded-2xl border border-zinc-700 bg-[#1c1c1e] px-4 py-3 text-right">
+                  <p className="text-xs uppercase tracking-[0.18em] text-zinc-500">
+                    Оценка
+                  </p>
+                  <p className="mt-1 text-sm font-medium text-amber-400 sm:text-base">
+                    4.9 / 5
+                  </p>
                 </div>
               </div>
             </div>
