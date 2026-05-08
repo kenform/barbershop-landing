@@ -2,23 +2,23 @@ function Barbers() {
   const barbers = [
     {
       name: "Алексей",
+      initials: "А",
       experience: "Опыт 7 лет",
       specialty: "Классические стрижки, fade, оформление бороды",
-      initials: "А",
       telegram: "https://t.me/your_barbershop",
     },
     {
       name: "Дмитрий",
+      initials: "Д",
       experience: "Опыт 5 лет",
       specialty: "Современные стрижки, текстура, индивидуальный стиль",
-      initials: "Д",
       telegram: "https://t.me/your_barbershop",
     },
     {
       name: "Максим",
+      initials: "М",
       experience: "Опыт 6 лет",
       specialty: "Борода, опасное бритьё, премиальный уход",
-      initials: "М",
       telegram: "https://t.me/your_barbershop",
     },
   ];
@@ -43,9 +43,9 @@ function Barbers() {
               key={barber.name}
               className="overflow-hidden rounded-2xl border border-zinc-800 bg-[#161616] transition hover:border-amber-400/40 hover:bg-[#1b1b1b]"
             >
-              <div className="relative aspect-[4/5] w-full overflow-hidden bg-gradient-to-br from-[#1d1d1f] via-[#111214] to-[#0a0a0b]">
-                <div className="absolute left-1/2 top-1/2 h-28 w-28 -translate-x-1/2 -translate-y-1/2 rounded-full bg-amber-400/10 blur-2xl" />
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.08),transparent_35%)]" />
+              <div className="relative aspect-[4/5] overflow-hidden bg-gradient-to-br from-[#1e1e20] via-[#111214] to-[#09090a]">
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.10),transparent_35%)]" />
+                <div className="absolute left-1/2 top-1/2 h-28 w-28 -translate-x-1/2 -translate-y-1/2 rounded-full bg-amber-400/10 blur-3xl" />
                 <div className="absolute inset-0 flex items-center justify-center">
                   <span className="text-6xl font-semibold tracking-[0.08em] text-white/90 sm:text-7xl">
                     {barber.initials}
