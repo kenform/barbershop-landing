@@ -8,42 +8,28 @@ function Header() {
         >
           BARBER
         </a>
+
         <nav className="hidden items-center gap-8 md:flex">
-          <a
-            href="#services"
-            className="text-sm text-zinc-300 transition hover:text-white"
-          >
+          <a href="#services" className="text-sm text-zinc-300 transition hover:text-white">
             Услуги
           </a>
-          <a
-            href="#barbers"
-            className="text-sm text-zinc-300 transition hover:text-white"
-          >
+          <a href="#barbers" className="text-sm text-zinc-300 transition hover:text-white">
             Мастера
           </a>
-          <a
-            href="#reviews"
-            className="text-sm text-zinc-300 transition hover:text-white"
-          >
+          <a href="#reviews" className="text-sm text-zinc-300 transition hover:text-white">
             Отзывы
           </a>
-          <a
-            href="#contacts"
-            className="text-sm text-zinc-300 transition hover:text-white"
-          >
+          <a href="#contacts" className="text-sm text-zinc-300 transition hover:text-white">
             Контакты
           </a>
         </nav>
-        <a
-          href="#contacts"
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-medium text-black transition hover:bg-amber-300 sm:px-5"
-        >
+
+        <a href="#contacts" className="btn-primary px-4 py-2.5 sm:px-5">
           Записаться
         </a>
       </div>
     </header>
   );
 }
+
 export default Header;

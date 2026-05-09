@@ -1,10 +1,39 @@
 @import "tailwindcss";
 
-html {
-  scroll-behavior: smooth;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: #0b0b0c;
+    color: #ffffff;
+  }
 }
 
-body {
-  margin: 0;
-  background: #0d0d0d;
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-amber-400 px-6 py-3 text-sm font-medium text-black transition duration-200 hover:bg-amber-300;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl border border-zinc-700 bg-zinc-900/40 px-6 py-3 text-sm font-medium text-white transition duration-200 hover:border-zinc-500 hover:bg-zinc-900;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-xl border border-zinc-800 bg-white/[0.02] px-6 py-3 text-sm font-medium text-zinc-200 transition duration-200 hover:border-zinc-600 hover:bg-white/[0.04] hover:text-white;
+  }
+
+  .section-shell {
+    @apply relative;
+  }
+
+  .section-inner {
+    @apply mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20;
+  }
+
+  .premium-card {
+    @apply rounded-[24px] border border-zinc-800 bg-[#171717] shadow-[0_18px_50px_rgba(0,0,0,0.22)];
+  }
 }
